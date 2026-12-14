@@ -6,6 +6,10 @@ A breaking change (renaming or removing a skill, subagent or principle, or chang
 
 ## [Unreleased]
 
+### Changed
+
+- The author and copyright holder are named "Maison GR" (not "Maison GR Inc.") until the company is incorporated.
+
 ## [1.7.1] - 2026-11-17
 
 ### Added

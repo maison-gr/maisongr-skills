@@ -2,7 +2,7 @@
   "name": "maison-gr",
   "description": "Maison GR engineering plugins for Claude Code.",
   "owner": {
-    "name": "Maison GR Inc.",
+    "name": "Maison GR",
     "url": "https://github.com/maison-gr"
   },
   "plugins": [

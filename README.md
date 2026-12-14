@@ -223,4 +223,4 @@ Open source from [Maison GR](https://www.maisongr.com), a software studio in Qu�
 
 ## License
 
-[MIT](LICENSE) © Maison GR Inc.
+[MIT](LICENSE) © Maison GR
