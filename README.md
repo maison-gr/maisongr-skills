@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/maison-gr/maisongr-skills/main/.github/social-preview.png" alt="maisongr-skills: seven principles and seventeen skills for AI coding agents" width="720">
+  <img src="https://raw.githubusercontent.com/maison-gr/maisongr-skills/main/.github/hero.jpg" alt="Maison GR open source, 05: maisongr-skills. Agents that ask, then prove it. Next to it, the install (17 skills, 3 subagents, AGENTS.md, CLAUDE.md) and a report caught listing npm test as verified when it never ran." width="720">
 </p>
 
 <h1 align="center">One engineering standard for every AI coding agent</h1>
@@ -211,6 +211,15 @@ Maison GR started from [andrej-karpathy-skills](https://github.com/multica-ai/an
 ## Further reading
 
 [Principles](docs/principles.md) · [Examples](EXAMPLES.md) · [Installation](docs/installation.md) · [Compatibility](docs/compatibility.md) · [FAQ](docs/faq.md) · [Architecture](docs/architecture.md) · [Changelog](CHANGELOG.md)
+
+## More from Maison GR
+
+Open source from [Maison GR](https://www.maisongr.com), a software studio in Québec City:
+
+- [maisongr-sitemap](https://github.com/maison-gr/maisongr-sitemap): one sitemap, two readers. The XML search engines need, and a page in your site's own design for people.
+- [Maison GR Sitemap for WordPress](https://github.com/maison-gr/maisongr-sitemap-wordpress): the same sitemap for WordPress, in your theme's colours and type.
+- [maisongr-typo](https://github.com/maison-gr/maisongr-typo): French typography, the Québec way, with a CI check.
+- [maisongr-law25](https://github.com/maison-gr/maisongr-law25): your Law 25 privacy impact assessment, next to your code, checked in CI.
 
 ## License
 
